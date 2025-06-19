@@ -1,8 +1,7 @@
 # Spring Boot Project Template with Authentication
 
-[![Java Version](https://img.shields.io/badge/Java-17-brightgreen)](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
-[![Spring Boot Version](https://img.shields.io/badge/Spring%20Boot-3.2.x-brightgreen)](https://spring.io/projects/spring-boot)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Java Version](https://img.shields.io/badge/Java-24-brightgreen)](https://www.oracle.com/java/technologies/javase/jdk24-archive-downloads.html)
+[![Spring Boot Version](https://img.shields.io/badge/Spring%20Boot-3.5.0-brightgreen)](https://spring.io/projects/spring-boot)
 
 A ready-to-use Spring Boot project template with JWT authentication, user roles, and refresh token functionality. This template provides a solid foundation for building secure REST APIs with proper authentication and authorization.
 
@@ -17,8 +16,8 @@ A ready-to-use Spring Boot project template with JWT authentication, user roles,
 
 ## Prerequisites
 
-- JDK 17 or higher
-- Gradle 7.6+ or Maven 3.6+
+- JDK 24 or higher
+- Gradle 8.5+ or Maven 3.9+
 - Docker (for running tests with Testcontainers)
 - MySQL (for development/production)
 
@@ -152,7 +151,7 @@ The application implements a global exception handler that provides consistent e
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is proprietary and has no specific open-source license.
 
 ## Acknowledgments
 
